@@ -1,0 +1,14 @@
+Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do.
+So she looked at the book her sister was reading, but it had no pictures or conversations in it.
+"What is the use of a book," thought Alice, "without pictures or conversations?"
+
+The sun rises in the east and sets in the west.
+The capital of France is Paris.
+Two plus two equals four.
+
+Once upon a time there was a small village beside a green forest.
+The people in the village told stories about brave travelers, hidden roads, and bright stars.
+Some stories were true, some were exaggerated, and some were simply invented by confident speakers.
+
+Learning from a tiny dataset can make a language model sound fluent without making it reliable.
+Validation loss helps us notice when the model is only memorizing the training text.

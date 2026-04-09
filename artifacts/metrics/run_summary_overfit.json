@@ -1,0 +1,18 @@
+{
+  "mode": "overfit",
+  "dataset_source": "Tiny Shakespeare subset",
+  "characters_used": 4967,
+  "vocab_size": 53,
+  "device": "cuda",
+  "model_parameters": 615733,
+  "elapsed_seconds": 19.68,
+  "diagnosis": "reasonable fit",
+  "metrics_csv": "artifacts\\metrics\\metrics_overfit.csv",
+  "plot_paths": [
+    "artifacts\\plots\\train_loss_overfit.png",
+    "artifacts\\plots\\val_loss_overfit.png",
+    "artifacts\\plots\\perplexity_overfit.png"
+  ],
+  "analysis_csv": "artifacts\\metrics\\qualitative_analysis_overfit.csv",
+  "analysis_txt": "artifacts\\samples\\qualitative_samples_overfit.txt"
+}

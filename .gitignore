@@ -1,0 +1,17 @@
+.venv/
+.python_packages/
+.python_packages_cuda/
+.matplotlib/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+artifacts/plots/*.png
+artifacts/metrics/*.csv
+artifacts/samples/*.txt
+
+!artifacts/plots/.gitkeep
+!artifacts/metrics/.gitkeep
+!artifacts/samples/.gitkeep

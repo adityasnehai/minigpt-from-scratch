@@ -1,0 +1,18 @@
+{
+  "mode": "normal",
+  "dataset_source": "Tiny Shakespeare subset",
+  "characters_used": 17876,
+  "vocab_size": 58,
+  "device": "cuda",
+  "model_parameters": 240634,
+  "elapsed_seconds": 29.68,
+  "diagnosis": "reasonable fit",
+  "metrics_csv": "artifacts\\metrics\\metrics_normal.csv",
+  "plot_paths": [
+    "artifacts\\plots\\train_loss_normal.png",
+    "artifacts\\plots\\val_loss_normal.png",
+    "artifacts\\plots\\perplexity_normal.png"
+  ],
+  "analysis_csv": "artifacts\\metrics\\qualitative_analysis_normal.csv",
+  "analysis_txt": "artifacts\\samples\\qualitative_samples_normal.txt"
+}

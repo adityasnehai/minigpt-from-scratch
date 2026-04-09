@@ -1,0 +1,34 @@
+Qualitative Prompt Evaluation
+========================================
+
+Prompt: The capital of France is
+Label: hallucinated
+The capital of France isss weud ther o mannryiteouf ye thad td t at th bi s e hed s'lf tuds, ts t seld HakN
+Oeveno
+
+Prompt: 2 + 2 =
+Label: hallucinated
+   Gre te ztiralend ,ery Marng sts t houat c
+Fan'e youssp zca 
+Wheoundad!
+WRa he wisoRists I 
+
+Prompt: Once upon a time
+Label: partially_correct
+Once upon a timel Tae arthe m'.
+eimas and asw:thanorM
+:ure e atelBed mid, but alo Pdf tld t,de tho or wesa
+
+Prompt: The sun rises in the
+Label: hallucinated
+The sun rises in thereetagsrt?eshit y wabenocoatrhoamiGwhofAnie:
+N m:
+Ay ging Cv thelBa whe wyuse!he toV
+Firb
+
+
+Prompt: Quantum entanglement tastes like
+Label: hallucinated
+uantum entanglement tastes like  w ndis h,rg tqat s d wTey,usA; besthinkend t ahesy s at y mLisA fth se n rs rat l:
+F
+NCf
